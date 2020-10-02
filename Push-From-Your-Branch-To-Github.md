@@ -6,7 +6,7 @@
 
 - `git status`
 
-- `git commit -m "Your Commit Message"
+- `git commit -m "Your Commit Message"`
 
   - Please be succinct and precise in your message, everyone will see it
 
